@@ -139,15 +139,15 @@ static uint8_t GetTimeLimitForLevel(uint8_t level)
 {
     if (level <= 4)
     {
-        return 8;   /* Level 1-4: 8s (truoc la 4s, tang len cho de bam suy nghi) */
+        return 8;   
     }
     else if (level <= 7)
     {
-        return 12;  /* Level 5-7: 12s (truoc la 7s) */
+        return 12;  
     }
     else
     {
-        return 16;  /* Level 8-10: 16s (truoc la 10s) */
+        return 16; 
     }
 }
 
