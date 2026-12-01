@@ -59,7 +59,7 @@
 /* Game parameters */
 #define MAX_SYMBOLS_PER_ROUND   10
 #define MAX_LEVEL               10
-#define SHOW_SEQ_TIME_MS        4000    /* Tang len 4s de kip nhin va ghi nho chuoi */
+#define SHOW_SEQ_TIME_MS        4000    /* Time read sequence */
 
 /*==================== DATA TYPES ====================*/
 typedef enum {
